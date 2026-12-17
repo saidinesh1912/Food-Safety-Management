@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>Food_Safety_Inspection__c.Restaurant__c</field>
+    </columns>
+    <columns>
+        <field>Food_Safety_Inspection__c.Inspection_Date__c</field>
+    </columns>
+    <columns>
+        <field>Food_Safety_Inspection__c.Inspector_Name__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Food_Safety_Inspection__c.Inspection_Score__c</field>
+    </columns>
+    <description>Analyzes food safety inspection scores and results.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Food_Safety_Inspection__c.Inspection_Result__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Food Safety Inspection Report</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$Food_Safety_Inspection__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Food_Safety_Inspection__c.Inspection_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

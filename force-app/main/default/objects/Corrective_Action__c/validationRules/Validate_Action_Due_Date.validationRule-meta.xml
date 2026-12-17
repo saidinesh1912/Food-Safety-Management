@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Action_Due_Date</fullName>
+    <active>true</active>
+    <description>Prevents corrective action deadlines before the associated inspection date.</description>
+    <errorConditionFormula>Due_Date__c &lt; Inspection__r.Inspection_Date__c</errorConditionFormula>
+    <errorDisplayField>Due_Date__c</errorDisplayField>
+    <errorMessage>Due date cannot be before the inspection date.</errorMessage>
+</ValidationRule>

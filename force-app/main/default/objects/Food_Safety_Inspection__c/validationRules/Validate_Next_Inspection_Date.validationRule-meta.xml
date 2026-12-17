@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Next_Inspection_Date</fullName>
+    <active>true</active>
+    <description>Ensures the next inspection date is after the current inspection date.</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Next_Inspection_Date__c)),
+    Next_Inspection_Date__c &lt;= Inspection_Date__c
+)</errorConditionFormula>
+    <errorDisplayField>Next_Inspection_Date__c</errorDisplayField>
+    <errorMessage>Next inspection date must be after the inspection date.</errorMessage>
+</ValidationRule>
